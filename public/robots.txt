@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://noelia-orsini-portafolio.lovable.app/sitemap.xml

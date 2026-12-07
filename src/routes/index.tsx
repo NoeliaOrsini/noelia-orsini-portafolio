@@ -12,9 +12,33 @@ import {
   GITHUB_URL,
 } from "@/components/portfolio-data";
 
-const TITULO = "Noelia Orsini | Desarrolladora Back-End y Abogada";
+const URL_BASE = "https://noelia-orsini-portafolio.lovable.app";
+const IMAGEN_SOCIAL =
+  "https://storage.googleapis.com/gpt-engineer-file-uploads/tRlVj1AjH2UrlR5oBu2mtN5elbC2/social-images/social-1785284352638-PORTAFOLIO_.webp";
+
+const TITULO = "Noelia Orsini | Desarrolladora Back-End y Abogada en Argentina";
 const DESC =
-  "Portafolio de Noelia Orsini: desarrolladora Back-End, abogada con más de 20 años de experiencia y consultora psicológica. Agentes de IA, automatización y Human-in-the-Loop.";
+  "Portafolio de Noelia Orsini en Argentina: desarrolladora Back-End, abogada con más de 20 años y consultora psicológica. Agentes de IA, RAG y Human-in-the-Loop.";
+
+const persona = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Noelia Orsini",
+  jobTitle: "Desarrolladora Back-End",
+  description: DESC,
+  url: `${URL_BASE}/`,
+  address: { "@type": "PostalAddress", addressCountry: "AR" },
+  areaServed: { "@type": "Country", name: "Argentina" },
+  knowsAbout: [
+    "Desarrollo back-end",
+    "Agentes de IA",
+    "Arquitectura RAG",
+    "Automatización de procesos",
+    "Compliance legal",
+    "Human-in-the-Loop",
+  ],
+  sameAs: [LINKEDIN_URL, GITHUB_URL],
+};
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -24,8 +48,13 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: TITULO },
       { property: "og:description", content: DESC },
       { property: "og:type", content: "profile" },
+      { property: "og:url", content: `${URL_BASE}/` },
+      { property: "og:image", content: IMAGEN_SOCIAL },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: IMAGEN_SOCIAL },
     ],
+    links: [{ rel: "canonical", href: `${URL_BASE}/` }],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(persona) }],
   }),
   component: Index,
 });
@@ -121,12 +150,14 @@ function Index() {
               height={1024}
               className="mx-auto mb-6 h-44 w-auto opacity-90 sm:h-56"
             />
-            <h1 className="font-script text-5xl font-bold italic leading-[1.05] text-gold-gradient sm:text-7xl lg:text-8xl">
-              Noelia Orsini
+            <h1 className="text-5xl leading-[1.05] sm:text-7xl lg:text-8xl">
+              <span className="block font-script font-bold italic text-gold-gradient">
+                Noelia Orsini
+              </span>
+              <span className="mt-6 block font-display text-lg text-teal sm:text-2xl">
+                Desarrolladora Back-End | Abogada | Consultora Psicológica
+              </span>
             </h1>
-            <p className="mt-6 font-display text-lg text-teal sm:text-2xl">
-              Desarrolladora Back-End | Abogada | Consultora Psicológica
-            </p>
             <p className="mt-4 text-xs uppercase tracking-[0.25em] text-muted-foreground">
               Human-in-the-Loop · IA responsable
             </p>

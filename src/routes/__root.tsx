@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -17,16 +18,16 @@ function NotFoundComponent() {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
+        <h2 className="mt-4 text-xl font-semibold text-foreground">Página no encontrada</h2>
         <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
+          La página que buscás no existe o fue movida.
         </p>
         <div className="mt-6">
           <Link
             to="/"
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Go home
+            Volver al inicio
           </Link>
         </div>
       </div>
@@ -34,7 +35,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -44,11 +45,11 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          This page didn't load
-        </h1>
+          <h1 className="text-xl font-semibold tracking-tight text-foreground">
+            Esta página no se cargó
+          </h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
+          Algo salió mal de nuestro lado. Podés intentar recargar o volver al inicio.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
@@ -58,13 +59,13 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
             }}
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Try again
+            Intentar de nuevo
           </button>
           <a
             href="/"
             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
-            Go home
+            Volver al inicio
           </a>
         </div>
       </div>
@@ -72,23 +73,35 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   );
 }
 
+const URL_BASE = "https://noelia-orsini-portafolio.lovable.app";
+const TITULO = "Noelia Orsini | Desarrolladora Back-End y Abogada";
+const DESCRIPCION =
+  "Portafolio de Noelia Orsini en Argentina: desarrolladora Back-End, abogada con más de 20 años y consultora psicológica. Agentes de IA, RAG y Human-in-the-Loop.";
+
+const sitio = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Portafolio de Noelia Orsini",
+  url: `${URL_BASE}/`,
+  inLanguage: "es-AR",
+  publisher: { "@type": "Person", name: "Noelia Orsini", url: `${URL_BASE}/` },
+};
+
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Noelia Orsini | Portafolio" },
-      { name: "description", content: "A modern, single-page portfolio showcasing a Senior Back-End Developer with legal and counseling expertise." },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Noelia Orsini | Portafolio" },
-      { property: "og:description", content: "A modern, single-page portfolio showcasing a Senior Back-End Developer with legal and counseling expertise." },
+      { title: TITULO },
+      { name: "description", content: DESCRIPCION },
+      { name: "author", content: "Noelia Orsini" },
+      { property: "og:title", content: TITULO },
+      { property: "og:description", content: DESCRIPCION },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Portafolio de Noelia Orsini" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Noelia Orsini | Portafolio" },
-      { name: "twitter:description", content: "A modern, single-page portfolio showcasing a Senior Back-End Developer with legal and counseling expertise." },
-      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/tRlVj1AjH2UrlR5oBu2mtN5elbC2/social-images/social-1785284352638-PORTAFOLIO_.webp" },
-      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/tRlVj1AjH2UrlR5oBu2mtN5elbC2/social-images/social-1785284352638-PORTAFOLIO_.webp" },
+      { name: "twitter:title", content: TITULO },
+      { name: "twitter:description", content: DESCRIPCION },
     ],
     links: [
       {
@@ -102,6 +115,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&display=swap",
       },
     ],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(sitio) }],
   }),
   shellComponent: RootShell,
   component: RootComponent,
@@ -111,7 +125,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="es-AR">
       <head>
         <HeadContent />
       </head>
