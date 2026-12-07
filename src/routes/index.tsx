@@ -16,9 +16,9 @@ const URL_BASE = "https://noelia-orsini-portafolio.lovable.app";
 const IMAGEN_SOCIAL =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/tRlVj1AjH2UrlR5oBu2mtN5elbC2/social-images/social-1785284352638-PORTAFOLIO_.webp";
 
-const TITULO = "Noelia Orsini | Desarrolladora Back-End y Abogada en Argentina";
+const TITULO = "Noelia Orsini | Desarrolladora Back-End e IA · Argentina y remoto";
 const DESC =
-  "Portafolio de Noelia Orsini en Argentina: desarrolladora Back-End, abogada con más de 20 años y consultora psicológica. Agentes de IA, RAG y Human-in-the-Loop.";
+  "Desarrolladora Back-End en Argentina, abierta a oportunidades remotas internacionales. Abogada y consultora psicológica. Proyectos de IA, RAG y Human-in-the-Loop.";
 
 const persona = {
   "@context": "https://schema.org",
@@ -28,7 +28,6 @@ const persona = {
   description: DESC,
   url: `${URL_BASE}/`,
   address: { "@type": "PostalAddress", addressCountry: "AR" },
-  areaServed: { "@type": "Country", name: "Argentina" },
   knowsAbout: [
     "Desarrollo back-end",
     "Agentes de IA",
@@ -51,6 +50,8 @@ export const Route = createFileRoute("/")({
       { property: "og:url", content: `${URL_BASE}/` },
       { property: "og:image", content: IMAGEN_SOCIAL },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: TITULO },
+      { name: "twitter:description", content: DESC },
       { name: "twitter:image", content: IMAGEN_SOCIAL },
     ],
     links: [{ rel: "canonical", href: `${URL_BASE}/` }],

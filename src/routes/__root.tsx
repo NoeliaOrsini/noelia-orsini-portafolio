@@ -74,9 +74,9 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 const URL_BASE = "https://noelia-orsini-portafolio.lovable.app";
-const TITULO = "Noelia Orsini | Desarrolladora Back-End y Abogada";
+const TITULO = "Noelia Orsini | Desarrolladora Back-End e IA · Argentina y remoto";
 const DESCRIPCION =
-  "Portafolio de Noelia Orsini en Argentina: desarrolladora Back-End, abogada con más de 20 años y consultora psicológica. Agentes de IA, RAG y Human-in-the-Loop.";
+  "Desarrolladora Back-End en Argentina, abierta a oportunidades remotas internacionales. Abogada y consultora psicológica. Proyectos de IA, RAG y Human-in-the-Loop.";
 
 const sitio = {
   "@context": "https://schema.org",
