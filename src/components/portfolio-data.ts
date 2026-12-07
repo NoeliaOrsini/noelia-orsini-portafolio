@@ -1,5 +1,14 @@
 export const proyectos = [
   {
+    titulo: "QA Automation — SauceDemo y ReqRes",
+    techs: ["Python", "Selenium WebDriver", "Pytest", "Requests", "GitHub Actions", "API Testing"],
+    problema:
+      "Los flujos críticos de una aplicación web y sus API pueden presentar fallas o regresiones difíciles de detectar cuando las pruebas dependen únicamente de validaciones manuales.",
+    solucion:
+      "Suite de pruebas automatizadas para validar la estabilidad y funcionalidad de los flujos clave de SauceDemo con Selenium WebDriver y Pytest, aplicando buenas prácticas de arquitectura de software. Incorpora pruebas de API contra ReqRes con Pytest y Requests para validar endpoints GET, POST y DELETE, y ejecuta controles automáticos en cada pull request mediante GitHub Actions.",
+    link: "https://github.com/NoeliaOrsini",
+  },
+  {
     titulo: "ConRed — Agente de Triage Inteligente",
     techs: ["Python", "LangChain", "LangGraph", "RAG", "Tavily", "Gradio", "Render"],
     problema:
@@ -123,6 +132,11 @@ export const hardSkills = [
   "IA aplicada y uso responsable",
   "Gestión de fuentes y privacidad",
   "Oracle Cloud Infrastructure (fundamentos)",
+  "Automatización QA",
+  "Selenium WebDriver",
+  "Pytest",
+  "Requests",
+  "GitHub Actions",
 ];
 
 export const softSkills = [
@@ -173,6 +187,12 @@ export const certificaciones = [
     entidad: "Google Skills",
     titulo: "Google Workspace - Talento Tech",
     detalle: "Certificación en Google Workspace por Talento Tech (febrero 2026).",
+  },
+  {
+    entidad: "Talento Tech",
+    titulo: "Automatización QA",
+    detalle:
+      "Formación en pruebas automatizadas web y de API con Selenium WebDriver, Pytest, Requests y GitHub Actions (agosto - diciembre 2028).",
   },
   {
     entidad: "Oracle Next Education (ONE) — Alura Latam",

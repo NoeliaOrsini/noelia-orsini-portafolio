@@ -16,9 +16,9 @@ const URL_BASE = "https://noelia-orsini-portafolio.lovable.app";
 const IMAGEN_SOCIAL =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/tRlVj1AjH2UrlR5oBu2mtN5elbC2/social-images/social-1785284352638-PORTAFOLIO_.webp";
 
-const TITULO = "Noelia Orsini | Desarrolladora Back-End e IA · Argentina y remoto";
+const TITULO = "Noelia Orsini | Soluciones con IA, Compliance y Automatización QA";
 const DESC =
-  "Desarrolladora Back-End en Argentina, abierta a oportunidades remotas internacionales. Abogada y consultora psicológica. Proyectos de IA, RAG y Human-in-the-Loop.";
+  "Soluciones tecnológicas con IA, agentes RAG, compliance y automatización QA. Desarrollo back-end y testing automatizado desde Argentina para clientes internacionales.";
 
 const persona = {
   "@context": "https://schema.org",
