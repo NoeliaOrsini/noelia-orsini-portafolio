@@ -198,9 +198,8 @@ function Index() {
               Human-in-the-Loop · IA responsable
             </p>
             <p className="mx-auto mt-8 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-              Desarrollo agentes de IA, soluciones de compliance y pruebas automatizadas que
-              combinan criterio jurídico, arquitectura de software y supervisión humana para
-              empresas de Argentina y del mundo.
+              Uniendo la seguridad jurídica, la arquitectura de software y la comprensión de los
+              procesos humanos para impulsar la transformación digital.
             </p>
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
               <a href="#proyectos" className="btn-gold">
@@ -222,9 +221,9 @@ function Index() {
             <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr]">
               <div className="space-y-5 text-base leading-relaxed text-muted-foreground">
                 <p>
-                  Soy desarrolladora Back-End y profesional en <strong className="text-foreground">Automatización QA</strong>, con formación en <strong className="text-foreground">JavaScript, Python, Java y C#</strong>,
-                  con experiencia en aplicaciones educativas, análisis de datos, pruebas automatizadas y automatizaciones
-                  con <strong className="text-foreground">n8n y Make</strong> y Python. Diseño APIs REST,
+                  Soy desarrolladora Back-End con formación en <strong className="text-foreground">JavaScript, Python, Java y C#</strong>,
+                  con experiencia en aplicaciones educativas, análisis de datos y automatizaciones
+                  con <strong className="text-foreground">n8n, Make</strong> y Python. Diseño APIs REST,
                   lógica de negocio y modelos de datos sobre MySQL, y trabajo con arquitecturas RAG y
                   orquestación de agentes con LangChain y LangGraph.
                 </p>
@@ -257,7 +256,7 @@ function Index() {
                     { k: "+20", v: "años de ejercicio profesional como abogada" },
                     { k: "4", v: "lenguajes: Java, Python, C# y JavaScript" },
                     { k: "80%", v: "de reducción del análisis legal preliminar con IA supervisada" },
-                    { k: "30+", v: "proyectos publicados en GitHub" },
+                    { k: "35+", v: "proyectos publicados en GitHub" },
                   ].map((i) => (
                   <li key={i.k} className="card-elegant p-6">
                     <p className="font-display text-3xl font-bold text-gradient">{i.k}</p>
@@ -377,8 +376,9 @@ function Index() {
               Conectemos <span className="text-gradient">profesionalmente</span>
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-muted-foreground">
-              Si tu empresa necesita soluciones con IA, automatización de procesos, compliance o
-              testing QA con supervisión humana, conversemos sobre tu proyecto.
+              Si buscás un perfil que combine desarrollo back-end, criterio jurídico y una mirada
+              humana sobre la tecnología, me encantará conversar sobre nuevos desafíos y
+              colaboraciones.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <a
