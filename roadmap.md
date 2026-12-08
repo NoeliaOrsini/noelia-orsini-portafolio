@@ -1,5 +1,7 @@
 # Tareas actuales
 
+- [x] Recuperar el título profesional con QA Automation después de Back-End, ampliar Sobre mí sin reemplazar lo existente, actualizar a 30+ proyectos e incluir abogada en los datos para Google.
+
 - [x] Incorporar Make en automatizaciones y habilidades, y comparar el título anterior con el actual sin modificarlo.
 - [x] Orientar los textos visibles y los datos para Google a servicios de IA, compliance y automatización QA, con alcance desde Argentina hacia clientes internacionales.
 - [x] Completar la certificación de Automatización QA con 80 horas reloj y dejar explícito ese perfil profesional.

@@ -16,15 +16,15 @@ const URL_BASE = "https://noelia-orsini-portafolio.lovable.app";
 const IMAGEN_SOCIAL =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/tRlVj1AjH2UrlR5oBu2mtN5elbC2/social-images/social-1785284352638-PORTAFOLIO_.webp";
 
-const TITULO = "Noelia Orsini | Soluciones con IA, Compliance y Automatización QA";
+const TITULO = "Noelia Orsini | Abogada, IA, Compliance y Automatización QA";
 const DESC =
-  "Soluciones tecnológicas con IA, agentes RAG, compliance y automatización QA. Desarrollo back-end y testing automatizado desde Argentina para clientes internacionales.";
+  "Abogada y desarrolladora back-end: soluciones con IA, agentes RAG, compliance y automatización QA desde Argentina para clientes internacionales.";
 
 const persona = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Noelia Orsini",
-  jobTitle: "Desarrolladora Back-End y profesional en Automatización QA",
+  jobTitle: "Desarrolladora Back-End, profesional en Automatización QA, Abogada y Consultora Psicológica",
   description: DESC,
   url: `${URL_BASE}/`,
   address: { "@type": "PostalAddress", addressCountry: "AR" },
@@ -191,7 +191,7 @@ function Index() {
                 Noelia Orsini
               </span>
               <span className="mt-6 block font-display text-lg text-teal sm:text-2xl">
-                Soluciones con IA | Compliance tecnológico | Automatización QA
+                Desarrolladora Back-End | QA Automation | Abogada | Consultora Psicológica
               </span>
             </h1>
             <p className="mt-4 text-xs uppercase tracking-[0.25em] text-muted-foreground">
@@ -229,6 +229,13 @@ function Index() {
                   orquestación de agentes con LangChain y LangGraph.
                 </p>
                 <p>
+                  Además, como profesional en <strong className="text-foreground">Automatización QA</strong>,
+                  desarrollo pruebas web con <strong className="text-foreground">Selenium WebDriver y Pytest</strong>
+                  {" "}y pruebas de API con <strong className="text-foreground">Pytest y Requests</strong>.
+                  Integro su ejecución con <strong className="text-foreground">GitHub Actions</strong>
+                  {" "}en cada pull request para validar los flujos críticos y detectar regresiones.
+                </p>
+                <p>
                   Durante más de 20 años construí una sólida{" "}
                   <strong className="text-foreground">trayectoria como abogada</strong>{" "}
                   (UBA, especialización en Derecho Empresarial), asesorando a empresas y particulares
@@ -250,7 +257,7 @@ function Index() {
                     { k: "+20", v: "años de ejercicio profesional como abogada" },
                     { k: "4", v: "lenguajes: Java, Python, C# y JavaScript" },
                     { k: "80%", v: "de reducción del análisis legal preliminar con IA supervisada" },
-                    { k: "26+", v: "proyectos publicados en GitHub" },
+                    { k: "30+", v: "proyectos publicados en GitHub" },
                   ].map((i) => (
                   <li key={i.k} className="card-elegant p-6">
                     <p className="font-display text-3xl font-bold text-gradient">{i.k}</p>
