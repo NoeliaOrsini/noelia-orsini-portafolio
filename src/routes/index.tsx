@@ -34,6 +34,7 @@ const persona = {
     "Agentes de IA",
     "Arquitectura RAG",
     "Automatización de procesos",
+    "Make",
     "Compliance legal",
     "Automatización QA",
     "Selenium WebDriver",
@@ -223,7 +224,7 @@ function Index() {
                 <p>
                   Soy desarrolladora Back-End y profesional en <strong className="text-foreground">Automatización QA</strong>, con formación en <strong className="text-foreground">JavaScript, Python, Java y C#</strong>,
                   con experiencia en aplicaciones educativas, análisis de datos, pruebas automatizadas y automatizaciones
-                  con <strong className="text-foreground">n8n</strong> y Python. Diseño APIs REST,
+                  con <strong className="text-foreground">n8n y Make</strong> y Python. Diseño APIs REST,
                   lógica de negocio y modelos de datos sobre MySQL, y trabajo con arquitecturas RAG y
                   orquestación de agentes con LangChain y LangGraph.
                 </p>

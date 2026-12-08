@@ -138,6 +138,7 @@ export const hardSkills = [
   "GitHub",
   "Postman",
   "n8n",
+  "Make",
   "IA aplicada y uso responsable",
   "Gestión de fuentes y privacidad",
   "Oracle Cloud Infrastructure (fundamentos)",
