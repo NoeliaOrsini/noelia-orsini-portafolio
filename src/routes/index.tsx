@@ -24,17 +24,47 @@ const persona = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Noelia Orsini",
-  jobTitle: "Desarrolladora Back-End",
+  jobTitle: "Desarrolladora Back-End y especialista en soluciones con IA",
   description: DESC,
   url: `${URL_BASE}/`,
   address: { "@type": "PostalAddress", addressCountry: "AR" },
+  areaServed: ["Argentina", "Internacional"],
   knowsAbout: [
     "Desarrollo back-end",
     "Agentes de IA",
     "Arquitectura RAG",
     "Automatización de procesos",
     "Compliance legal",
+    "Automatización QA",
+    "Selenium WebDriver",
+    "Pytest",
     "Human-in-the-Loop",
+  ],
+  makesOffer: [
+    {
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: "Soluciones tecnológicas con IA",
+        serviceType: "Agentes de IA, arquitecturas RAG y automatización de procesos",
+      },
+    },
+    {
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: "Compliance tecnológico",
+        serviceType: "Automatización de análisis legal, privacidad y supervisión humana",
+      },
+    },
+    {
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: "Automatización QA",
+        serviceType: "Pruebas automatizadas web y de API con integración continua",
+      },
+    },
   ],
   sameAs: [LINKEDIN_URL, GITHUB_URL],
 };
@@ -44,6 +74,10 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: TITULO },
       { name: "description", content: DESC },
+      {
+        name: "google-site-verification",
+        content: "J4BeIWa8KiYcqohWLJp-2yL1zSpQn-1mIXJf9HuewrQ",
+      },
       { property: "og:title", content: TITULO },
       { property: "og:description", content: DESC },
       { property: "og:type", content: "profile" },
@@ -156,15 +190,16 @@ function Index() {
                 Noelia Orsini
               </span>
               <span className="mt-6 block font-display text-lg text-teal sm:text-2xl">
-                Desarrolladora Back-End | Abogada | Consultora Psicológica
+                Soluciones con IA | Compliance tecnológico | Automatización QA
               </span>
             </h1>
             <p className="mt-4 text-xs uppercase tracking-[0.25em] text-muted-foreground">
               Human-in-the-Loop · IA responsable
             </p>
             <p className="mx-auto mt-8 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-              Uniendo la seguridad jurídica, la arquitectura de software y la comprensión de los
-              procesos humanos para impulsar la transformación digital.
+              Desarrollo agentes de IA, soluciones de compliance y pruebas automatizadas que
+              combinan criterio jurídico, arquitectura de software y supervisión humana para
+              empresas de Argentina y del mundo.
             </p>
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
               <a href="#proyectos" className="btn-gold">
@@ -334,9 +369,8 @@ function Index() {
               Conectemos <span className="text-gradient">profesionalmente</span>
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-muted-foreground">
-              Si buscás un perfil que combine desarrollo back-end, criterio jurídico y una mirada
-              humana sobre la tecnología, me encantará conversar sobre nuevos desafíos y
-              colaboraciones.
+              Si tu empresa necesita soluciones con IA, automatización de procesos, compliance o
+              testing QA con supervisión humana, conversemos sobre tu proyecto.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <a

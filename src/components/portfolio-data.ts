@@ -6,7 +6,7 @@ export const proyectos = [
       "Los flujos críticos de una aplicación web y sus API pueden presentar fallas o regresiones difíciles de detectar cuando las pruebas dependen únicamente de validaciones manuales.",
     solucion:
       "Suite de pruebas automatizadas para validar la estabilidad y funcionalidad de los flujos clave de SauceDemo con Selenium WebDriver y Pytest, aplicando buenas prácticas de arquitectura de software. Incorpora pruebas de API contra ReqRes con Pytest y Requests para validar endpoints GET, POST y DELETE, y ejecuta controles automáticos en cada pull request mediante GitHub Actions.",
-    link: "https://github.com/NoeliaOrsini",
+    link: "https://github.com/NoeliaOrsini/automation-saucedemo-noelia-orsini",
   },
   {
     titulo: "ConRed — Agente de Triage Inteligente",
