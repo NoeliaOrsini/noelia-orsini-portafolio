@@ -24,7 +24,7 @@ const persona = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Noelia Orsini",
-  jobTitle: "Desarrolladora Back-End y especialista en soluciones con IA",
+  jobTitle: "Desarrolladora Back-End y profesional en Automatización QA",
   description: DESC,
   url: `${URL_BASE}/`,
   address: { "@type": "PostalAddress", addressCountry: "AR" },
@@ -221,8 +221,8 @@ function Index() {
             <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr]">
               <div className="space-y-5 text-base leading-relaxed text-muted-foreground">
                 <p>
-                  Soy desarrolladora Back-End con formación en <strong className="text-foreground">JavaScript, Python, Java y C#</strong>,
-                  con experiencia en aplicaciones educativas, análisis de datos y automatizaciones
+                  Soy desarrolladora Back-End y profesional en <strong className="text-foreground">Automatización QA</strong>, con formación en <strong className="text-foreground">JavaScript, Python, Java y C#</strong>,
+                  con experiencia en aplicaciones educativas, análisis de datos, pruebas automatizadas y automatizaciones
                   con <strong className="text-foreground">n8n</strong> y Python. Diseño APIs REST,
                   lógica de negocio y modelos de datos sobre MySQL, y trabajo con arquitecturas RAG y
                   orquestación de agentes con LangChain y LangGraph.
@@ -397,7 +397,7 @@ function Index() {
       <footer className="border-t border-border/60 px-5 py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 text-xs text-muted-foreground sm:flex-row">
           <p>© {new Date().getFullYear()} Noelia Orsini — Portafolio profesional</p>
-          <p>Desarrolladora Back-End | Abogada | Consultora Psicológica</p>
+          <p>Desarrolladora Back-End | Automatización QA | Abogada | Consultora Psicológica</p>
         </div>
       </footer>
     </div>

@@ -1,5 +1,14 @@
 export const proyectos = [
   {
+    titulo: "Don Ramiro — Gestión de Taller Mecánico",
+    techs: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript ES6+", "LocalStorage", "Playwright", "GitHub Actions", "WhatsApp"],
+    problema:
+      "Las llamadas constantes de clientes, la falta de registro en trabajos extra y la dificultad para identificar qué mecánico tiene cada vehículo generan interrupciones y demoras en el taller.",
+    solucion:
+      "Aplicación web mobile-first para gestionar vehículos en tiempo real con semáforo de estados, asignación por mecánico, aprobaciones con marca de tiempo y avisos por WhatsApp. Incluye historial, exportación e importación de datos y pruebas automatizadas con Playwright integradas a GitHub Actions.",
+    link: "https://github.com/NoeliaOrsini/taller-mecanico-don-ramiro-",
+  },
+  {
     titulo: "QA Automation — SauceDemo y ReqRes",
     techs: ["Python", "Selenium WebDriver", "Pytest", "Requests", "GitHub Actions", "API Testing"],
     problema:
@@ -137,6 +146,7 @@ export const hardSkills = [
   "Pytest",
   "Requests",
   "GitHub Actions",
+  "Playwright",
 ];
 
 export const softSkills = [
@@ -192,7 +202,7 @@ export const certificaciones = [
     entidad: "Talento Tech",
     titulo: "Automatización QA",
     detalle:
-      "Formación en pruebas automatizadas web y de API con Selenium WebDriver, Pytest, Requests y GitHub Actions (agosto - diciembre 2028).",
+      "Formación de 80 horas reloj en pruebas automatizadas web y de API con Selenium WebDriver, Pytest, Requests y GitHub Actions (agosto - diciembre 2028).",
   },
   {
     entidad: "Oracle Next Education (ONE) — Alura Latam",
