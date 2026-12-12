@@ -216,6 +216,24 @@ export const certificaciones = [
     detalle:
       "Santander Open Academy (Power BI, Python), Talento Tech (Business Intelligence, Unity 2D, Analista de datos) y Desafío Latam (English for Developers).",
   },
+  {
+    entidad: "Código Facilito",
+    titulo: "Fundamentos de Product Engineering con IA",
+    detalle:
+      "Formación en diseño y desarrollo de productos digitales con IA a partir de problemas concretos y necesidades reales (2026). Relevamiento del problema y de las necesidades y prioridades del cliente; prompts personalizados, contextualizados y orientados a objetivos; Mega Prompting y desarrollo guiado por especificaciones (Spec Driven Development, SDD). Definición del contexto y las funcionalidades del proyecto, del perfil de cliente ideal (ICP) y de la persona usuaria (User Persona). Construcción de guías de marca y criterios de diseño; diseño, prototipado, iteración y refinamiento de soluciones con herramientas de IA.",
+  },
+  {
+    entidad: "Oracle Next Education (ONE)",
+    titulo: "ONE G10 — AI for Tech · Technology AI Builder",
+    detalle:
+      "Formación en construcción, integración y orquestación de soluciones de IA (2026). Ingeniería y desarrollo de agentes, sistemas multiagente y coordinación con LangChain y LangGraph. Integración de herramientas, memoria y búsqueda; generación aumentada por recuperación (RAG) y conexión de modelos de lenguaje con fuentes de datos y conocimiento externo. Automatización de flujos de trabajo con n8n y desarrollo con Python y herramientas para crear interfaces de interacción con soluciones de IA.",
+  },
+  {
+    entidad: "Oracle Next Education (ONE)",
+    titulo: "ONE G11 — AI for Business · Business AI Builder",
+    detalle:
+      "Formación en aplicación estratégica de IA en organizaciones y procesos de negocio (2026). Estrategia de negocios e identificación de oportunidades; inteligencia de datos y toma de decisiones basada en información; IA para marketing, comunicación y generación de contenidos. Gobernanza, ética, transparencia y evaluación de riesgos, con uso responsable y supervisión humana (Human in the Loop). Automatización de procesos empresariales y diseño de soluciones con Make, Opal, Gemini Gems y ChatGPT Work, considerando objetivos, personas y necesidades organizacionales.",
+  },
 ];
 
 export const LINKEDIN_URL = "https://www.linkedin.com/in/noelia-orsini/";
