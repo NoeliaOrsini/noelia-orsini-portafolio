@@ -8,5 +8,7 @@
 - [x] Agregar el proyecto de pruebas automatizadas de SauceDemo y ReqRes con GitHub Actions y su enlace directo.
 - [x] Revisar el repositorio del Taller Mecánico Don Ramiro y agregarlo al portafolio.
 - [x] Aplicar el título de servicios y la descripción con Abogada, LegalTech y protección de datos sin cambiar el contenido visible.
-- [ ] Publicar los textos acordados y completar la verificación del sitio y el envío del sitemap en Google Search Console.
+- [x] Completar la verificación del sitio y el envío del sitemap en Google Search Console.
+- [x] Confirmar que los cambios se limitan al título y la descripción para Google, sin modificar el contenido visible.
+- [ ] Publicar los textos acordados para Google.
 - [x] Verificar el contenido, los metadatos, los enlaces y la presentación en celular.
