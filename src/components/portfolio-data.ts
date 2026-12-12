@@ -220,7 +220,7 @@ export const certificaciones = [
     entidad: "Código Facilito",
     titulo: "Fundamentos de Product Engineering con IA",
     detalle:
-      "Formación en diseño y desarrollo de productos digitales con IA a partir de problemas concretos y necesidades reales (2026). Relevamiento del problema y de las necesidades y prioridades del cliente; prompts personalizados, contextualizados y orientados a objetivos; Mega Prompting y desarrollo guiado por especificaciones (Spec Driven Development, SDD). Definición del contexto y las funcionalidades del proyecto, del perfil de cliente ideal (ICP) y de la persona usuaria (User Persona). Construcción de guías de marca y criterios de diseño; diseño, prototipado, iteración y refinamiento de soluciones con herramientas de IA.",
+      "Formación en diseño y desarrollo de productos digitales con IA a partir de problemas concretos y necesidades reales (2026). Relevamiento del problema y de las necesidades y prioridades del cliente; prompts personalizados, contextualizados y orientados a objetivos; Meta Prompting y desarrollo guiado por especificaciones (Spec Driven Development, SDD). Definición del contexto y las funcionalidades del proyecto, del perfil de cliente ideal (ICP) y de la persona usuaria (User Persona). Construcción de guías de marca y criterios de diseño; diseño, prototipado, iteración y refinamiento de soluciones con herramientas de IA.",
   },
   {
     entidad: "Oracle Next Education (ONE)",
