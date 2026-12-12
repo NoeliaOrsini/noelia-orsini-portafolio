@@ -357,7 +357,7 @@ function Index() {
 
         <section id="certificaciones" className="border-t border-border/60 px-5 py-24">
           <div className="mx-auto max-w-6xl">
-            <Titulo kicker="Formación continua">Formaciones</Titulo>
+            <Titulo kicker="Formación continua">Formaciones y Certificaciones</Titulo>
             <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
               {certificaciones.map((c) => (
                 <article key={c.titulo} className="card-elegant p-6">
