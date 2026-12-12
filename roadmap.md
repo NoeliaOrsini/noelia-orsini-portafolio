@@ -10,5 +10,5 @@
 - [x] Aplicar el título de servicios y la descripción con Abogada, LegalTech y protección de datos sin cambiar el contenido visible.
 - [x] Completar la verificación del sitio y el envío del sitemap en Google Search Console.
 - [x] Confirmar que los cambios se limitan al título y la descripción para Google, sin modificar el contenido visible.
-- [ ] Publicar los textos acordados para Google.
+- [x] Solicitar la publicación de los textos acordados para Google; despliegue programado.
 - [x] Verificar el contenido, los metadatos, los enlaces y la presentación en celular.
