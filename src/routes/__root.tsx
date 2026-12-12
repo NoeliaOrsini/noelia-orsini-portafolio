@@ -74,9 +74,9 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 const URL_BASE = "https://noelia-orsini-portafolio.lovable.app";
-const TITULO = "Noelia Orsini | Abogada, IA, Compliance y Automatización QA";
+const TITULO = "Noelia Orsini | Soluciones con IA, Compliance y Automatización QA";
 const DESCRIPCION =
-  "Abogada y desarrolladora back-end: soluciones con IA, agentes RAG, compliance y automatización QA desde Argentina para clientes internacionales.";
+  "Abogada y desarrolladora back-end especializada en IA, LegalTech, protección de datos y automatización QA, desde Argentina para clientes internacionales.";
 
 const sitio = {
   "@context": "https://schema.org",

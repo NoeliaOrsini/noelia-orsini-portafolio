@@ -16,9 +16,9 @@ const URL_BASE = "https://noelia-orsini-portafolio.lovable.app";
 const IMAGEN_SOCIAL =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/tRlVj1AjH2UrlR5oBu2mtN5elbC2/social-images/social-1785284352638-PORTAFOLIO_.webp";
 
-const TITULO = "Noelia Orsini | Abogada, IA, Compliance y Automatización QA";
+const TITULO = "Noelia Orsini | Soluciones con IA, Compliance y Automatización QA";
 const DESC =
-  "Abogada y desarrolladora back-end: soluciones con IA, agentes RAG, compliance y automatización QA desde Argentina para clientes internacionales.";
+  "Abogada y desarrolladora back-end especializada en IA, LegalTech, protección de datos y automatización QA, desde Argentina para clientes internacionales.";
 
 const persona = {
   "@context": "https://schema.org",

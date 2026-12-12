@@ -7,5 +7,6 @@
 - [x] Completar la certificación de Automatización QA con 80 horas reloj y dejar explícito ese perfil profesional.
 - [x] Agregar el proyecto de pruebas automatizadas de SauceDemo y ReqRes con GitHub Actions y su enlace directo.
 - [x] Revisar el repositorio del Taller Mecánico Don Ramiro y agregarlo al portafolio.
-- [ ] Completar la verificación del sitio y el envío del sitemap en Google Search Console; requiere autorizar una nueva publicación.
+- [x] Aplicar el título de servicios y la descripción con Abogada, LegalTech y protección de datos sin cambiar el contenido visible.
+- [ ] Publicar los textos acordados y completar la verificación del sitio y el envío del sitemap en Google Search Console.
 - [x] Verificar el contenido, los metadatos, los enlaces y la presentación en celular.
