@@ -141,6 +141,9 @@ export const hardSkills = [
   "Postman",
   "n8n",
   "Make",
+  "Opal",
+  "ChatGPT Work",
+  "Gemini Gems / Skills",
   "IA aplicada y uso responsable",
   "Gestión de fuentes y privacidad",
   "Oracle Cloud Infrastructure (fundamentos)",
@@ -234,7 +237,7 @@ export const certificaciones = [
     entidad: "Oracle Next Education (ONE)",
     titulo: "ONE G11 — AI for Business · Business AI Builder",
     detalle:
-      "Formación en aplicación estratégica de IA en organizaciones y procesos de negocio (2026). Estrategia de negocios e identificación de oportunidades; inteligencia de datos y toma de decisiones basada en información; IA para marketing, comunicación y generación de contenidos. Gobernanza, ética, transparencia y evaluación de riesgos, con uso responsable y supervisión humana (Human in the Loop). Automatización de procesos empresariales y diseño de soluciones con Make, Opal, Gemini Gems y ChatGPT Work, considerando objetivos, personas y necesidades organizacionales.",
+      "Formación en aplicación estratégica de IA en organizaciones y procesos de negocio (2026). Estrategia de negocios e identificación de oportunidades; inteligencia de datos y toma de decisiones basada en información; IA para marketing, comunicación y generación de contenidos. Gobernanza, ética, transparencia y evaluación de riesgos, con uso responsable y supervisión humana (Human in the Loop). Automatización de procesos empresariales y diseño de soluciones con Make, Opal, Gemini Gems / Skills y ChatGPT Work, considerando objetivos, personas y necesidades organizacionales.",
   },
 ];
 
