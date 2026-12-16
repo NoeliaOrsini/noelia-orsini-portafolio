@@ -12,36 +12,36 @@ export const proyectos = [
     titulo: "QA Automation — SauceDemo y ReqRes",
     techs: ["Python", "Selenium WebDriver", "Pytest", "Requests", "GitHub Actions", "API Testing"],
     problema:
-      "Los flujos críticos de una aplicación web y sus API pueden presentar fallas o regresiones difíciles de detectar cuando las pruebas dependen únicamente de validaciones manuales.",
+      "Las pruebas manuales pueden dejar sin detectar errores en los flujos críticos de una aplicación web y sus API, especialmente después de incorporar cambios.",
     solucion:
-      "Suite de pruebas automatizadas para validar la estabilidad y funcionalidad de los flujos clave de SauceDemo con Selenium WebDriver y Pytest, aplicando buenas prácticas de arquitectura de software. Incorpora pruebas de API contra ReqRes con Pytest y Requests para validar endpoints GET, POST y DELETE, y ejecuta controles automáticos en cada pull request mediante GitHub Actions.",
+      "Pruebas automatizadas web con Selenium WebDriver y Pytest para SauceDemo, y pruebas de API con Pytest y Requests para ReqRes. La suite valida operaciones GET, POST y DELETE y se ejecuta en cada pull request mediante GitHub Actions para detectar regresiones.",
     link: "https://github.com/NoeliaOrsini/automation-saucedemo-noelia-orsini",
   },
   {
     titulo: "ConRed — Agente de Triage Inteligente",
     techs: ["Python", "LangChain", "LangGraph", "RAG", "Tavily", "Gradio", "Render"],
     problema:
-      "Las víctimas de ciberdelitos y ataques informáticos no saben qué pasos urgentes seguir ni cómo priorizar la respuesta ante un incidente.",
+      "Ante un ciberdelito o ataque informático, las personas necesitan orientación clara para identificar los pasos urgentes y priorizar su respuesta.",
     solucion:
-      "Agente autónomo que orquesta flujos complejos con LangChain y LangGraph. Combina una arquitectura RAG respaldada por protocolos de ciberseguridad y recomendaciones para la ciudadanía basadas en fuentes oficiales, con búsqueda web en tiempo real a través de Tavily. Ofrece una interfaz interactiva en Gradio y está desplegado en Render y Railway para garantizar alta disponibilidad.",
+      "Agente de IA con LangChain, LangGraph y arquitectura RAG especializada en ciberseguridad. Combina protocolos y recomendaciones de fuentes oficiales con búsqueda web mediante Tavily, y ofrece una interfaz de consulta en Gradio.",
     link: "https://github.com/NoeliaOrsini/conred-agente-triage",
   },
   {
     titulo: "Agente de Compliance Legal — Auditoría de TyC (Letra Chica)",
     techs: ["n8n", "Gemini", "SerpApi", "Gmail", "GDPR"],
     problema:
-      "Del lado del usuario, casi nadie lee los Términos y Condiciones: se hace clic en \"Aceptar\" sin dimensionar qué datos se ceden. Del lado de la empresa, revisar esos textos manualmente frente a la Ley de Protección de Datos Personales y el GDPR es lento y la expone a sanciones y riesgos legales.",
+      "Para usar muchas aplicaciones, las personas deben aceptar términos y condiciones extensos que suelen no leer por su longitud. Además, la revisión manual dificulta identificar riesgos legales, cláusulas abusivas y problemas de privacidad y protección de datos, tanto para usuarios como para empresas.",
     solucion:
-      "Flujo orquestado en n8n con IA que detecta cláusulas abusivas y envía informes automáticos por email para validación humana. Un esquema Human-in-the-Loop que reduce un 80% el tiempo de análisis preliminar sin perder la supervisión profesional.",
+      "Automatización del análisis legal preliminar con IA y n8n. Detecta cláusulas potencialmente abusivas y envía informes por correo para revisión profesional, manteniendo la supervisión humana antes de tomar decisiones.",
     link: "https://github.com/NoeliaOrsini/ai-terms-privacy-analyzer-n8n",
   },
   {
     titulo: 'Asistente "Nova" — Arquitectura RAG para Recursos Humanos',
     techs: ["Python", "RAG", "Human-in-the-Loop", "PDF", "SerApi"],
     problema:
-      "La elaboración de informes de RR.HH. cruzando datos internos (sueldos, desempeño, licencias) con normativas legales es un proceso manual y lento, lo que dificulta la trazabilidad y el control seguro de la información.",
+      "Elaborar informes de recursos humanos exige cruzar datos de sueldos, desempeño y vacaciones con normativa legal. Hacerlo manualmente consume tiempo y dificulta documentar las fuentes utilizadas.",
     solucion:
-      "Asistente RAG que analiza datos internos anonimizados con ID (evalúa sueldos y sus variaciones, resume desempeño por sector, identifica perfiles destacados y calcula vacaciones pendientes) y utiliza búsquedas web (SerApi) para legislación y jurisprudencia. Determina automáticamente la fuente, redacta el informe para revisión humana (Human-in-the-Loop) y, tras su aprobación, exporta el PDF con total trazabilidad, reduciendo el tiempo de elaboración de estos informes en un 80%.",
+      "Asistente de IA con arquitectura RAG para automatizar la elaboración de informes de RR. HH. Analiza datos internos anonimizados, consulta legislación y jurisprudencia y genera informes con fuentes identificadas. Tras la revisión humana, permite exportarlos en PDF con trazabilidad.",
 
     link: "https://github.com/NoeliaOrsini/nova-agente-rag-human-in-the-loop",
   },
