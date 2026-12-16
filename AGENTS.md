@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep `/index` as a permanent redirect to `/` so alternate homepage links open the canonical portfolio without duplicating its content.
